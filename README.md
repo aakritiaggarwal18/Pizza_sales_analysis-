@@ -1,4 +1,4 @@
-**🍕 Pizza Sales Analysis — SQL Data Analytics Project**
+# **🍕 Pizza Sales Analysis — SQL Data Analytics Project** #
 
 **Overview**
 
